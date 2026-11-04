@@ -1,0 +1,21 @@
+title: 内外傷弁惑論 原文・現代語訳
+description: 金の李杲『内外傷弁惑論』（明の仁寿堂刊本）の原文（句読点つき），校異・校訂，日本語訳と解説
+lang: ja
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+relative_links:
+  enabled: true
+  collections: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE
