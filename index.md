@@ -4,7 +4,7 @@ title: 目次
 
 # 内外傷弁惑論 原文・現代語訳
 
-金の李杲（東垣）の『内外傷弁惑論』三巻を、論と方ごとの単位に分け、句読点を付けた原文、資料間の校異・校訂、日本語訳と解説を組み合わせたもの。各単位のページから日本語訳に移れる。
+金の李杲（東垣）の『内外傷弁惑論』三巻を、論と方ごとの単位に分け、句読点を付けた原文、資料間の校異・校訂、日本語訳・英訳と解説を組み合わせたもの。各単位のページから日本語訳・英訳に移れる。
 
 - 作り方・資料・字体の方針：[README（GitHub）](https://github.com/medicalcloud/naigaishobenwakuron#readme)、[字体と変換の方針](字体と変換の方針.md)
 - 全データ（Markdown＋YAML）：[GitHub medicalcloud/naigaishobenwakuron](https://github.com/medicalcloud/naigaishobenwakuron)

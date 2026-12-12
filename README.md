@@ -1,8 +1,8 @@
 # 内外傷弁惑論 原文・現代語訳
 
-金の李杲（東垣、1180〜1251）の『内外傷弁惑論』三巻の原文を、論と方ごとの小さな単位に分け、資料間の異同（校異）・校訂、日本語訳、解説を付けて、人にも機械にも読みやすい形にしたもの。
+金の李杲（東垣、1180〜1251）の『内外傷弁惑論』三巻の原文を、論と方ごとの小さな単位に分け、資料間の異同（校異）・校訂、日本語訳・英訳、解説を付けて、人にも機械にも読みやすい形にしたもの。
 
-全73単位について、句読点を付けた原文、校異・校訂・注釈、日本語訳（原文の訳と解説）がそろっている。英訳はない。
+全73単位について、句読点を付けた原文、校異・校訂・注釈、日本語訳・英訳（原文の訳と解説）がそろっている。
 
 ## 構成
 
@@ -11,6 +11,7 @@ NN_巻/
   index.md      単位の一覧
   NNN.md        原文（句読点つき）＋校異・校訂・注釈
   NNN.ja.md     日本語訳：原文の訳・解説
+  NNN.en.md     英訳：同じ内容の英語版
 ```
 
 - 巻は 00（李杲の自序と四庫全書の提要）、01 巻上、02 巻中、03 巻下。
@@ -29,7 +30,7 @@ NN_巻/
 | title | 単位の題（底本の見出し） |
 | punctuated | 原文に句読点を付けたか |
 
-訳のファイル（`.ja.md`）の頭には `unit` `lang` `source`（対応する原文のファイル）を付け、方の単位には `formulas`（方の名）を付けている。
+訳のファイル（`.ja.md` `.en.md`）の頭には `unit` `lang` `source`（対応する原文のファイル）を付け、方の単位には `formulas`（方の名）を付けている。
 
 ### 訳と解説の書き方
 
@@ -83,4 +84,4 @@ NN_巻/
 
 ## English summary
 
-Structured edition of the *Neiwaishang bianhuo lun* (*Clarifying Doubts about Internal and External Damage*) by Li Gao (Dongyuan, 1180–1251), based on the Ming Renshoutang edition of 1583 as transcribed by Zhongyi jicheng, with punctuation, textual notes collated against the Siku quanshu edition, Wikisource and Daizhige, and Japanese translations and notes. No English translation is included. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.
+Structured edition of the *Neiwaishang bianhuo lun* (*Clarifying Doubts about Internal and External Damage*) by Li Gao (Dongyuan, 1180–1251), based on the Ming Renshoutang edition of 1583 as transcribed by Zhongyi jicheng, with punctuation, textual notes collated against the Siku quanshu edition, Wikisource and Daizhige, and Japanese and English translations with notes. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.
